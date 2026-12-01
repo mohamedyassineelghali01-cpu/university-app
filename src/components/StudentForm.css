@@ -1,0 +1,37 @@
+.sform h2 {
+  text-align: center;
+  margin: 0;
+}
+
+.fgroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.fgroup label {
+  font-weight: bold;
+}
+
+.fgroup input,
+.fgroup select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.fgroup input:focus,
+.fgroup select:focus {
+  border-color: blue;
+  outline: none;
+}
+
+.btnsubmit {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+}
