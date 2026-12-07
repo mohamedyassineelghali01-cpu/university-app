@@ -1,0 +1,28 @@
+.etudiants {
+  text-align: center;
+  padding: 10px 16px;
+}
+
+.actions {
+  margin: 10px 0;
+}
+
+.btn-toggle {
+  padding: 8px 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #ecd9bf;
+  cursor: pointer;
+}
+
+.btn-toggle:hover {
+  background-color: #333;
+  color: white;
+}
+
+.etudiants input[type="text"] {
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

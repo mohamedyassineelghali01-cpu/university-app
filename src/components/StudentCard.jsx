@@ -1,5 +1,6 @@
 import { useState } from 'react';
-// import './App.css'
+import { Link } from 'react-router-dom';
+
 
 import './StudentCard.css'
 
@@ -15,9 +16,6 @@ function StudentCard(props) {
     : "Afficher les coordonnées"}
   </button>
 
- 
-  
- 
 
   return (
    
@@ -40,6 +38,10 @@ function StudentCard(props) {
         <h3><span id='g'>Groupe :</span>  {props.Groupe}</h3>
 
         <h3><span id='v'>Ville :</span> {props.Ville} </h3>
+
+        <Link to={`/etudiants/${props.id}`}>
+          <button id='bt'>Détails</button>
+        </Link>
 
         <a href={`mailto:${props.Email}`}>
           <button id='bt'>contacter</button>

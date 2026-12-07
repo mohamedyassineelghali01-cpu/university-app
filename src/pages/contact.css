@@ -1,0 +1,14 @@
+.contact {
+  flex: 1;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.contact h1 { margin-top: 0; color: #2d3a8c; }
+.contact p  { margin: 8px 0; }
+.contact a  { display: inline-block; margin-top: 16px; color: #5b5bd6; font-weight: 600; }

@@ -72,7 +72,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       <h2>{etudiantAModifier ? "Modifier l'étudiant" : "Ajouter un étudiant"}</h2>
 
       <div className="fgroup">
-        <label For="nom">Nom:</label>
+        <label htmlFor="nom">Nom:</label>
         <input
           type="text"
           id="nom"
@@ -86,7 +86,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="prenom">Prénom:</label>
+        <label htmlFor="prenom">Prénom:</label>
         <input
           type="text"
           id="prenom"
@@ -100,7 +100,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="email">Email:</label>
+        <label htmlFor="email">Email:</label>
         <input
           type="email"
           id="email"
@@ -114,7 +114,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="telephone">Téléphone:</label>
+        <label htmlFor="telephone">Téléphone:</label>
         <input
           type="tel"
           id="telephone"
@@ -128,7 +128,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="filiere">Filière:</label>
+        <label htmlFor="filiere">Filière:</label>
         <select
           id="filiere"
           name="filiere"
@@ -145,7 +145,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="annee">Année d'étude:</label>
+        <label htmlFor="annee">Année d'étude:</label>
         <input
           type="text"
           id="annee"
@@ -158,7 +158,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="groupe">Groupe:</label>
+        <label htmlFor="groupe">Groupe:</label>
         <input
           type="text"
           id="groupe"
@@ -171,7 +171,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="ville">Ville:</label>
+        <label htmlFor="ville">Ville:</label>
         <input
           type="text"
           id="ville"
@@ -184,7 +184,7 @@ function StudentForm({ onAjouterEtudiant, etudiantAModifier, onModifierEtudiant 
       </div>
 
       <div className="fgroup">
-        <label For="image">Image:</label>
+        <label htmlFor="image">Image:</label>
         <input
           type="file"
           id="image"

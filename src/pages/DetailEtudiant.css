@@ -1,0 +1,33 @@
+.detail-etudiant {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.retour-link {
+  display: inline-block;
+  padding: 8px 16px;
+  margin-bottom: 15px;
+  color: #333;
+  text-decoration: none;
+  background-color: #ecd9bf;
+  border-radius: 4px;
+}
+
+.detail-etudiant img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.infos {
+  display: inline-block;
+  margin-top: 15px;
+  text-align: left;
+}
+
+.infos p {
+  margin: 10px 0;
+}
